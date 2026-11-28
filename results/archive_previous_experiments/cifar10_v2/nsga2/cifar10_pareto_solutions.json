@@ -1,0 +1,38 @@
+{
+    "num_pareto_solutions": 2,
+    "best_config": {
+        "aggregation": "krum",
+        "learning_rate": 0.0005725285898714675,
+        "local_epochs": 3,
+        "clip_norm": 73.08929857692257,
+        "trimmed_ratio": 0.29459587426844047,
+        "val_macro_f1_under_attack": 0.15890984729028043,
+        "performance_degradation": 0.0,
+        "communication_kb": 83732.34375,
+        "obj_neg_macro_f1": -0.15890984729028043
+    },
+    "all_pareto_solutions": [
+        {
+            "aggregation": "krum",
+            "learning_rate": 0.0005725285898714675,
+            "local_epochs": 3,
+            "clip_norm": 73.08929857692257,
+            "trimmed_ratio": 0.29459587426844047,
+            "val_macro_f1_under_attack": 0.15890984729028043,
+            "performance_degradation": 0.0,
+            "communication_kb": 83732.34375,
+            "obj_neg_macro_f1": -0.15890984729028043
+        },
+        {
+            "aggregation": "krum",
+            "learning_rate": 0.0005725285898714675,
+            "local_epochs": 3,
+            "clip_norm": 73.08929857692257,
+            "trimmed_ratio": 0.29459587426844047,
+            "val_macro_f1_under_attack": 0.15890984729028043,
+            "performance_degradation": 0.0,
+            "communication_kb": 83732.34375,
+            "obj_neg_macro_f1": -0.15890984729028043
+        }
+    ]
+}

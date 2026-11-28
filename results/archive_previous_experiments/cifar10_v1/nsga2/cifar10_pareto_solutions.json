@@ -1,0 +1,25 @@
+{
+    "num_pareto_solutions": 1,
+    "best_config": {
+        "aggregation": "krum",
+        "learning_rate": 0.018284344670789134,
+        "local_epochs": 3,
+        "clip_norm": 2.7935908574576422,
+        "trimmed_ratio": 0.2125964844738918,
+        "val_f1_under_attack": 0.05079647868909613,
+        "performance_degradation": 0.0,
+        "communication_kb": 36579.84375
+    },
+    "all_pareto_solutions": [
+        {
+            "aggregation": "krum",
+            "learning_rate": 0.018284344670789134,
+            "local_epochs": 3,
+            "clip_norm": 2.7935908574576422,
+            "trimmed_ratio": 0.2125964844738918,
+            "val_f1_under_attack": 0.05079647868909613,
+            "performance_degradation": 0.0,
+            "communication_kb": 36579.84375
+        }
+    ]
+}

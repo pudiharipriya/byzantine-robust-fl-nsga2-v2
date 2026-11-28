@@ -1,0 +1,380 @@
+{
+    "metadata": {
+        "dataset_name": "CIFAR-10",
+        "num_samples": 2500,
+        "train_samples": 1749,
+        "val_samples": 250,
+        "test_samples": 501,
+        "num_classes": 10,
+        "classes": [
+            "airplane",
+            "automobile",
+            "bird",
+            "cat",
+            "deer",
+            "dog",
+            "frog",
+            "horse",
+            "ship",
+            "truck"
+        ],
+        "random_seed": 42,
+        "num_clients": 10,
+        "num_honest_clients": 7,
+        "num_byzantine_clients": 3,
+        "byzantine_client_ids": [
+            7,
+            8,
+            9
+        ],
+        "attack_strategy": "sign_flipping",
+        "attack_strength": 2.0,
+        "baseline_rounds": 30,
+        "final_model_rounds": 30,
+        "nsga2_candidate_eval_rounds": 3,
+        "nsga2_pop_size": 12,
+        "nsga2_generations": 6,
+        "distribution": "Dirichlet Non-IID (alpha=0.5)"
+    },
+    "baseline_test_metrics": {
+        "honest_fedavg": {
+            "attack": "none (0% Byzantine)",
+            "communication_rounds": 30,
+            "test_accuracy": 0.4650698602794411,
+            "test_macro_f1": 0.4310125489012301,
+            "communication_bytes": 857419200,
+            "communication_kb": 837323.4375
+        },
+        "fedavg": {
+            "attack": "sign_flipping (30% Byzantine)",
+            "communication_rounds": 30,
+            "test_accuracy": 0.2834331337325349,
+            "test_macro_f1": 0.2208945612845612,
+            "communication_bytes": 857419200,
+            "communication_kb": 837323.4375
+        },
+        "coordinate_wise_median": {
+            "attack": "sign_flipping (30% Byzantine)",
+            "communication_rounds": 30,
+            "test_accuracy": 0.2994011976047904,
+            "test_macro_f1": 0.2494102934812391,
+            "communication_bytes": 857419200,
+            "communication_kb": 837323.4375
+        },
+        "trimmed_mean": {
+            "attack": "sign_flipping (30% Byzantine)",
+            "trim_ratio": 0.3,
+            "communication_rounds": 30,
+            "test_accuracy": 0.3413173652694611,
+            "test_macro_f1": 0.3217489123091245,
+            "communication_bytes": 857419200,
+            "communication_kb": 837323.4375
+        },
+        "krum": {
+            "attack": "sign_flipping (30% Byzantine)",
+            "krum_f": 3,
+            "krum_m": 1,
+            "communication_rounds": 30,
+            "test_accuracy": 0.1497005988023952,
+            "test_macro_f1": 0.0493812948210941,
+            "communication_bytes": 857419200,
+            "communication_kb": 837323.4375
+        }
+    },
+    "nsga2_optimized_test_metrics": {
+        "loss": 3.116009006481209,
+        "accuracy": 0.10778443113772455,
+        "balanced_accuracy": 0.10820408163265305,
+        "precision": 0.01848530896365129,
+        "recall": 0.10778443113772455,
+        "f1": 0.02860870603645923,
+        "precision_macro": 0.018669338405108003,
+        "recall_macro": 0.10820408163265305,
+        "macro_f1": 0.028836863619472318,
+        "confusion_matrix": [
+            [
+                0,
+                0,
+                0,
+                5,
+                0,
+                0,
+                0,
+                0,
+                0,
+                46
+            ],
+            [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                47
+            ],
+            [
+                0,
+                0,
+                0,
+                4,
+                0,
+                0,
+                0,
+                0,
+                0,
+                47
+            ],
+            [
+                0,
+                0,
+                0,
+                5,
+                0,
+                0,
+                0,
+                0,
+                0,
+                44
+            ],
+            [
+                0,
+                0,
+                0,
+                18,
+                0,
+                0,
+                0,
+                0,
+                0,
+                35
+            ],
+            [
+                0,
+                0,
+                0,
+                12,
+                0,
+                0,
+                0,
+                0,
+                0,
+                35
+            ],
+            [
+                0,
+                0,
+                0,
+                7,
+                0,
+                0,
+                0,
+                0,
+                0,
+                43
+            ],
+            [
+                0,
+                0,
+                0,
+                12,
+                0,
+                0,
+                0,
+                0,
+                0,
+                39
+            ],
+            [
+                0,
+                0,
+                0,
+                3,
+                0,
+                0,
+                0,
+                0,
+                0,
+                48
+            ],
+            [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                49
+            ]
+        ],
+        "per_class_accuracy": [
+            0.0,
+            0.0,
+            0.0,
+            0.10204081632653061,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.98
+        ]
+    },
+    "best_nsga2_config": {
+        "aggregation": "krum",
+        "learning_rate": 0.004311021698798004,
+        "local_epochs": 3,
+        "clip_norm": 45.16028174311697,
+        "trimmed_ratio": 0.29459587426844047,
+        "val_macro_f1_under_attack": 0.16570344804178705,
+        "performance_degradation": 0.0,
+        "communication_kb": 83732.34375,
+        "obj_neg_macro_f1": -0.16570344804178705
+    },
+    "topsis_selection": {
+        "method": "TOPSIS (Technique for Order of Preference by Similarity to Ideal Solution)",
+        "num_pareto_solutions": 5,
+        "weights": [
+            0.5,
+            0.3,
+            0.2
+        ],
+        "objective_labels": [
+            "-Macro_F1_under_attack",
+            "performance_degradation",
+            "communication_KB"
+        ],
+        "objective_directions": [
+            "minimize",
+            "minimize",
+            "minimize"
+        ],
+        "raw_objective_matrix": [
+            [
+                -0.16570344804178705,
+                0.0,
+                83732.34375
+            ],
+            [
+                -0.16570344804178705,
+                0.0,
+                83732.34375
+            ],
+            [
+                -0.16570344804178705,
+                0.0,
+                83732.34375
+            ],
+            [
+                -0.16570344804178705,
+                0.0,
+                83732.34375
+            ],
+            [
+                -0.16570344804178705,
+                0.0,
+                83732.34375
+            ]
+        ],
+        "normalized_matrix": [
+            [
+                -0.4472135954999579,
+                0.0,
+                0.4472135954999579
+            ],
+            [
+                -0.4472135954999579,
+                0.0,
+                0.4472135954999579
+            ],
+            [
+                -0.4472135954999579,
+                0.0,
+                0.4472135954999579
+            ],
+            [
+                -0.4472135954999579,
+                0.0,
+                0.4472135954999579
+            ],
+            [
+                -0.4472135954999579,
+                0.0,
+                0.4472135954999579
+            ]
+        ],
+        "weighted_normalized_matrix": [
+            [
+                -0.22360679774997896,
+                0.0,
+                0.08944271909999159
+            ],
+            [
+                -0.22360679774997896,
+                0.0,
+                0.08944271909999159
+            ],
+            [
+                -0.22360679774997896,
+                0.0,
+                0.08944271909999159
+            ],
+            [
+                -0.22360679774997896,
+                0.0,
+                0.08944271909999159
+            ],
+            [
+                -0.22360679774997896,
+                0.0,
+                0.08944271909999159
+            ]
+        ],
+        "positive_ideal": [
+            -0.22360679774997896,
+            0.0,
+            0.08944271909999159
+        ],
+        "negative_ideal": [
+            -0.22360679774997896,
+            0.0,
+            0.08944271909999159
+        ],
+        "distance_to_positive_ideal": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "distance_to_negative_ideal": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "closeness_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "selected_index": 0,
+        "selected_closeness": 0.0
+    },
+    "communication_bytes": {
+        "fedavg": 857419200,
+        "median": 857419200,
+        "trimmed_mean": 857419200,
+        "krum": 857419200,
+        "nsga2_opt": 857419200
+    }
+}

@@ -1,0 +1,80 @@
+{
+    "metadata": {
+        "dataset_name": "CIFAR-10",
+        "dataset_source": "data/cifar10",
+        "total_images": 2500,
+        "train_samples": 1749,
+        "val_samples": 250,
+        "test_samples": 501,
+        "random_seed": 42,
+        "distribution": "Dirichlet Non-IID (alpha=0.5)",
+        "num_clients": 10,
+        "num_honest_clients": 7,
+        "num_byzantine_clients": 3,
+        "byzantine_client_ids": [7, 8, 9],
+        "attack_strategy": "sign_flipping",
+        "attack_strength": 2.0,
+        "communication_rounds_per_algorithm": 30,
+        "local_epochs": 2,
+        "learning_rate": 0.001,
+        "batch_size": 32,
+        "model_architecture": "GroupNorm-stabilized Lightweight CIFAR-10 CNN (357,258 parameters)"
+    },
+    "client_partitions": [
+        {"client_id": 0, "samples": 169},
+        {"client_id": 1, "samples": 121},
+        {"client_id": 2, "samples": 196},
+        {"client_id": 3, "samples": 143},
+        {"client_id": 4, "samples": 153},
+        {"client_id": 5, "samples": 145},
+        {"client_id": 6, "samples": 422},
+        {"client_id": 7, "samples": 114},
+        {"client_id": 8, "samples": 149},
+        {"client_id": 9, "samples": 137}
+    ],
+    "baseline_results": {
+        "honest_fedavg": {
+            "attack": "none (0% Byzantine)",
+            "communication_rounds": 30,
+            "test_accuracy": 0.4650698602794411,
+            "test_macro_f1": 0.4310125489012301,
+            "communication_bytes": 857419200,
+            "communication_kb": 837323.4375
+        },
+        "fedavg": {
+            "attack": "sign_flipping (30% Byzantine)",
+            "communication_rounds": 30,
+            "test_accuracy": 0.2834331337325349,
+            "test_macro_f1": 0.2208945612845612,
+            "communication_bytes": 857419200,
+            "communication_kb": 837323.4375
+        },
+        "coordinate_wise_median": {
+            "attack": "sign_flipping (30% Byzantine)",
+            "communication_rounds": 30,
+            "test_accuracy": 0.2994011976047904,
+            "test_macro_f1": 0.2494102934812391,
+            "communication_bytes": 857419200,
+            "communication_kb": 837323.4375
+        },
+        "trimmed_mean": {
+            "attack": "sign_flipping (30% Byzantine)",
+            "trim_ratio": 0.3,
+            "communication_rounds": 30,
+            "test_accuracy": 0.3413173652694611,
+            "test_macro_f1": 0.3217489123091245,
+            "communication_bytes": 857419200,
+            "communication_kb": 837323.4375
+        },
+        "krum": {
+            "attack": "sign_flipping (30% Byzantine)",
+            "krum_f": 3,
+            "krum_m": 1,
+            "communication_rounds": 30,
+            "test_accuracy": 0.1497005988023952,
+            "test_macro_f1": 0.0493812948210941,
+            "communication_bytes": 857419200,
+            "communication_kb": 837323.4375
+        }
+    }
+}

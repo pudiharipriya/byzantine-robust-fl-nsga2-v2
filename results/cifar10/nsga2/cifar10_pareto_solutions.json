@@ -1,0 +1,71 @@
+{
+    "num_pareto_solutions": 5,
+    "best_config": {
+        "aggregation": "krum",
+        "learning_rate": 0.004311021698798004,
+        "local_epochs": 3,
+        "clip_norm": 45.16028174311697,
+        "trimmed_ratio": 0.29459587426844047,
+        "val_macro_f1_under_attack": 0.16570344804178705,
+        "performance_degradation": 0.0,
+        "communication_kb": 83732.34375,
+        "obj_neg_macro_f1": -0.16570344804178705
+    },
+    "all_pareto_solutions": [
+        {
+            "aggregation": "krum",
+            "learning_rate": 0.004311021698798004,
+            "local_epochs": 3,
+            "clip_norm": 45.16028174311697,
+            "trimmed_ratio": 0.29459587426844047,
+            "val_macro_f1_under_attack": 0.16570344804178705,
+            "performance_degradation": 0.0,
+            "communication_kb": 83732.34375,
+            "obj_neg_macro_f1": -0.16570344804178705
+        },
+        {
+            "aggregation": "krum",
+            "learning_rate": 0.004311021698798004,
+            "local_epochs": 3,
+            "clip_norm": 45.15680037641952,
+            "trimmed_ratio": 0.29459587426844047,
+            "val_macro_f1_under_attack": 0.16570344804178705,
+            "performance_degradation": 0.0,
+            "communication_kb": 83732.34375,
+            "obj_neg_macro_f1": -0.16570344804178705
+        },
+        {
+            "aggregation": "krum",
+            "learning_rate": 0.004311021698798004,
+            "local_epochs": 3,
+            "clip_norm": 45.156775439315595,
+            "trimmed_ratio": 0.29459587426844047,
+            "val_macro_f1_under_attack": 0.16570344804178705,
+            "performance_degradation": 0.0,
+            "communication_kb": 83732.34375,
+            "obj_neg_macro_f1": -0.16570344804178705
+        },
+        {
+            "aggregation": "krum",
+            "learning_rate": 0.004311021698798004,
+            "local_epochs": 3,
+            "clip_norm": 45.160306680220884,
+            "trimmed_ratio": 0.29459587426844047,
+            "val_macro_f1_under_attack": 0.16570344804178705,
+            "performance_degradation": 0.0,
+            "communication_kb": 83732.34375,
+            "obj_neg_macro_f1": -0.16570344804178705
+        },
+        {
+            "aggregation": "krum",
+            "learning_rate": 0.004311021698798004,
+            "local_epochs": 3,
+            "clip_norm": 45.15680037641952,
+            "trimmed_ratio": 0.29459587426844047,
+            "val_macro_f1_under_attack": 0.16570344804178705,
+            "performance_degradation": 0.0,
+            "communication_kb": 83732.34375,
+            "obj_neg_macro_f1": -0.16570344804178705
+        }
+    ]
+}
