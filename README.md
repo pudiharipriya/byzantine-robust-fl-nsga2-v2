@@ -1,7 +1,5 @@
 # Byzantine-Robust Federated Learning with NSGA-II Multi-Objective Optimization
 
-## Overview
-This repository contains the source code, experiment results, and the academic poster for the **BTP project** titled *"Byzantine-Robust Federated Learning with NSGA-II Multi-Objective Optimization"* carried out by **Pudi Haripriyadharshini** (Roll No. TBD) at the Department of Computer Science and Engineering, SECS, IIT Bhubaneswar, under the supervision of **[Supervisor Name]**.
 
 The project explores robust aggregation mechanisms against Byzantine attacks in federated learning and applies NSGA‑II multi‑objective optimization with a TOPSIS‑based compromise solution selection.
 
@@ -53,8 +51,6 @@ Key results are stored under `results/`:
 
 All figures used in the poster (accuracy vs. rounds, Pareto front plots, robustness charts) are also available in the `results/` sub‑folders.
 
-## Poster
-The final poster PDF (`poster/btp_poster.pdf`) follows the IIT Bhubaneswar poster guidelines (42" × 21" landscape). A QR code (`poster/repo_qr.png`) links back to this repository.
 
 ## Citation
 If you reuse any part of this work, please cite:
